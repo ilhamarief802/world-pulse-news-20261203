@@ -1,0 +1,23 @@
+# working environment — never published
+.venv/
+__pycache__/
+*.pyc
+
+# research material and third-party content
+src/news/
+src/data/items.json
+.checkpoint/
+out/
+
+# competitor artwork kept only for private benchmarking: publishing another
+# entrant's image would be a licence violation and a duplicate-asset risk
+ref/
+
+# QA helper that reads a local model-router key from the operator's own env
+# file; the key never enters a file, but the reader has no business in a
+# public repository
+tools/vlook.py
+
+# OS / editor noise
+.DS_Store
+*.swp

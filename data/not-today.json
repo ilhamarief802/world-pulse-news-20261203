@@ -1,0 +1,53 @@
+{
+ "rows": [
+  {
+   "id": "rubio-ukraine",
+   "label": "US warning on the Ukraine war",
+   "why": "still on every front page this morning",
+   "real_day": "2026-12-02",
+   "outlet": "BBC",
+   "evidence": "Rubio warns Ukraine war risks spreading into other countries"
+  },
+  {
+   "id": "california-video",
+   "label": "California storm footage check",
+   "why": "second-day follow-up to the storm",
+   "real_day": "2026-12-02",
+   "outlet": "BBC",
+   "evidence": "What video is real and what's fake from California storm?"
+  },
+  {
+   "id": "bolivia-protest",
+   "label": "La Paz drivers' protest",
+   "why": "third day of the same strike",
+   "real_day": "2026-12-02",
+   "outlet": "Anadolu",
+   "evidence": "Bolivian police fire tear gas at drivers' protest in La Paz on 3rd day of strike"
+  },
+  {
+   "id": "rosebank",
+   "label": "Rosebank oil field decision",
+   "why": "a decision still pending",
+   "real_day": "2026-12-02",
+   "outlet": "BBC",
+   "evidence": "Decision on Rosebank oil field likely to be pushed into next year"
+  },
+  {
+   "id": "school-lunch",
+   "label": "US school lunch rules",
+   "why": "proposed the day before",
+   "real_day": "2026-12-02",
+   "outlet": "NPR",
+   "evidence": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food"
+  },
+  {
+   "id": "huang-closed",
+   "label": "Nvidia testimony, closed door",
+   "why": "the public hearing was today, this was not",
+   "real_day": "2026-12-02",
+   "outlet": "BBC",
+   "evidence": "Lawmakers react to Huang's closed door testimony"
+  }
+ ],
+ "note": "pubDate from the outlet's own feed"
+}

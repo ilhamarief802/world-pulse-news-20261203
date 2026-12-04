@@ -1,0 +1,1224 @@
+{
+  "edition": "2026-12-03",
+  "edition_label": "THURSDAY 3 DECEMBER 2026",
+  "utc_window": "2026-12-03T00:00:00Z to 2026-12-03T23:59:59Z",
+  "feeds_polled": 31,
+  "items_seen_today": 322,
+  "stories": [
+    {
+      "id": "ua-strikes",
+      "region": "EUROPE",
+      "country": "Ukraine",
+      "lat": 50.45,
+      "lon": 30.52,
+      "pin": "Kyiv",
+      "category": "WAR",
+      "headline": "24 dead as Russia hits Kyiv, Kharkiv",
+      "short": "Kyiv counts its dead",
+      "fact": "A daytime wave of drones and missiles killed at least 24 people across Ukraine: 10 in the Kyiv region and 6 at a bus station in Kharkiv, with 90+ hurt. A drone damaged the German embassy and the National Opera.",
+      "verify": "CONFIRMED",
+      "sources": [
+        "France 24",
+        "BBC",
+        "Le Monde",
+        "Kyiv city authorities"
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+        "https://www.france24.com/en/video/20261203-russian-strikes-leave-24-dead-across-ukraine-opera-and-german-embassy-hit",
+        "https://www.france24.com/en/video/20261203-ukraine-projectile-damages-national-opera-and-german-embassy-in-kyiv"
+      ],
+      "stat": "24",
+      "stat_label": "KILLED ACROSS UKRAINE",
+      "hero": true,
+      "rank": 1,
+      "url_verified": true,
+      "feeds": [
+        "bbc_europe",
+        "f24",
+        "lm"
+      ]
+    },
+    {
+      "id": "kim-beijing",
+      "region": "EAST ASIA",
+      "country": "China / North Korea",
+      "lat": 39.9,
+      "lon": 116.4,
+      "pin": "Beijing",
+      "category": "DIPLOMACY",
+      "headline": "Kim ends first Beijing state visit since 1982",
+      "short": "Kim wraps up Beijing visit",
+      "fact": "Kim Jong Un ended his first state visit to China and boarded his armoured train home, after talks, a banquet and tea with Xi Jinping. It was the first such visit by a North Korean leader in more than four decades.",
+      "verify": "CONFIRMED",
+      "sources": [
+        "Yonhap",
+        "Anadolu",
+        "DW",
+        "Japan Times"
+      ],
+      "urls": [
+        "https://www.aa.com.tr/en/asia-pacific/kim-leaves-china-after-wrapping-up-1st-state-visit-report/4146116",
+        "https://www.dw.com/en/what-did-north-korea-s-kim-get-out-of-china-state-visit-with-xi/a-80129915?maca=en-rss-en-world-4025-rdf",
+        "https://www.japantimes.co.jp/news/2026/12/03/asia-pacific/politics/xi-kim-jong-un-red-carpet-trump/"
+      ],
+      "stat": "1st",
+      "stat_label": "SINCE 1982",
+      "hero": true,
+      "rank": 2,
+      "url_verified": true,
+      "feeds": [
+        "anadolu",
+        "dw",
+        "jt"
+      ]
+    },
+    {
+      "id": "mauritania-boat",
+      "region": "AFRICA",
+      "country": "Mauritania",
+      "lat": 19.1,
+      "lon": -16.1,
+      "pin": "Nouakchott coast",
+      "category": "MIGRATION",
+      "headline": "100+ feared dead on migrant boat",
+      "short": "Migrant boat disaster off Mauritania",
+      "fact": "An overcrowded boat carrying migrants from Senegal ran aground off Mauritania; the UN migration agency and local officials said more than 100 were feared dead after passengers ran out of food and water. Spain recorded 15,754 arrivals by boat in the Canary Islands in November.",
+      "verify": "CONFIRMED",
+      "sources": [
+        "BBC",
+        "France 24",
+        "UN IOM",
+        "Spain interior ministry"
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/videos/cqx2wgrjzeejo?at_medium=RSS&at_campaign=rss",
+        "https://www.france24.com/en/video/20261203-more-than-100-feared-dead-on-migrant-boat-off-mauritania"
+      ],
+      "stat": "100+",
+      "stat_label": "FEARED DEAD",
+      "hero": true,
+      "rank": 3,
+      "url_verified": true,
+      "feeds": [
+        "bbc_africa",
+        "f24"
+      ]
+    },
+    {
+      "id": "el-nino",
+      "region": "GLOBAL",
+      "country": "World",
+      "lat": 0.0,
+      "lon": -25.0,
+      "pin": "Pacific",
+      "category": "CLIMATE",
+      "headline": "UN: strongest El Nino since 1950",
+      "short": "Strongest El Nino on record",
+      "fact": "The UN's weather agency declared this El Nino the strongest since records began in 1950, 'completely off the charts', and said it will keep pushing global temperatures into uncharted territory well into next year.",
+      "verify": "CONFIRMED",
+      "sources": [
+        "BBC",
+        "United Nations",
+        "Al Jazeera",
+        "WMO"
+      ],
+      "urls": [
+        "https://www.aljazeera.com/news/2026/12/3/strongest-el-nino-on-record-to-peak-in-december-and-january-un-warns?traffic_source=rss",
+        "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+        "https://www.france24.com/en/video/20261203-super-el-ni%C3%B1o-and-climate-change-fuel-fears-of-extreme-australian-summer"
+      ],
+      "stat": "1950",
+      "stat_label": "STRONGEST SINCE",
+      "hero": true,
+      "rank": 4,
+      "url_verified": true,
+      "feeds": [
+        "aj",
+        "bbc_latam",
+        "bbc_top",
+        "f24b",
+        "un"
+      ]
+    },
+    {
+      "id": "nepal-floods",
+      "region": "SOUTH ASIA",
+      "country": "Nepal",
+      "lat": 27.72,
+      "lon": 85.32,
+      "pin": "Kathmandu",
+      "category": "DISASTER",
+      "headline": "Nepal declares flood missing dead",
+      "short": "Flood missing declared dead",
+      "fact": "Nepal formally declared dead the people still missing from August's floods, clearing the way for death certificates and compensation. Outlets differ on the toll: about 4,000 (CBC, BBC) against an earlier list of 5,500 missing (Al Jazeera).",
+      "verify": "DISPUTED",
+      "sources": [
+        "BBC",
+        "CBC",
+        "Al Jazeera"
+      ],
+      "urls": [
+        "https://www.aljazeera.com/news/2026/12/3/nepal-declares-dead-thousands-of-people-missing-after-august-floods?traffic_source=rss",
+        "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+        "https://www.cbc.ca/news/world/nepal-death-certificates-9.7446057?cmp=rss"
+      ],
+      "stat": "~4,000",
+      "stat_label": "DECLARED DEAD",
+      "hero": true,
+      "rank": 5,
+      "url_verified": true,
+      "feeds": [
+        "aj",
+        "bbc_asia",
+        "cbc"
+      ]
+    },
+    {
+      "id": "nvidia-hearing",
+      "region": "NORTH AMERICA",
+      "country": "United States",
+      "lat": 38.9,
+      "lon": -77.04,
+      "pin": "Washington DC",
+      "category": "TECHNOLOGY",
+      "headline": "Huang admits chips reached China",
+      "short": "Nvidia chips smuggled to China",
+      "fact": "Nvidia CEO Jensen Huang told a public Senate Banking Committee hearing that advanced AI chips had been smuggled into China, facing questions over export controls and his ties to Alice Huang, whom US officials link to Chinese intelligence.",
+      "verify": "CONFIRMED",
+      "sources": [
+        "CBC",
+        "DW",
+        "NPR",
+        "Anadolu",
+        "Times of India"
+      ],
+      "urls": [
+        "https://www.aljazeera.com/news/liveblog/2026/12/3/live-nvidia-ceo-jensen-huang-faces-us-senate-hearing-over-china-ties?traffic_source=rss",
+        "https://www.cbc.ca/news/world/livestory/nvidia-jensen-huang-us-senate-committee-testimony-alice-spy-9.7444733?cmp=rss",
+        "https://www.dw.com/en/nvidia-s-jensen-huang-faces-lawmakers-in-open-senate-committee-hearing/a-80131631?maca=en-rss-en-world-4025-rdf"
+      ],
+      "stat": "A800",
+      "stat_label": "CHIPS DIVERTED",
+      "hero": false,
+      "rank": 6,
+      "url_verified": true,
+      "feeds": [
+        "aj",
+        "cbc",
+        "dw",
+        "f24",
+        "lm",
+        "npr",
+        "toi"
+      ]
+    },
+    {
+      "id": "gaza-flood",
+      "region": "MIDDLE EAST",
+      "country": "Palestine",
+      "lat": 31.42,
+      "lon": 34.35,
+      "pin": "Gaza",
+      "category": "HUMANITARIAN",
+      "headline": "Storm floods 22,500 Gaza tents",
+      "short": "Gaza floods swamp aid",
+      "fact": "A second storm in a month flooded 22,500 tents and swamped hospital wards in Gaza, killing a five-year-old boy who drowned in an agricultural pond; 50,000 Palestinians now live with permanent disabilities, with rehabilitation services down 62%.",
+      "verify": "CONFIRMED",
+      "sources": [
+        "Anadolu",
+        "BBC",
+        "Al Jazeera",
+        "France 24",
+        "Gaza Government Media Office"
+      ],
+      "urls": [
+        "https://www.aljazeera.com/news-analysis/2026/12/3/tragedy-rains-flood-tents-hospitals-in-gaza-amid-israeli-aid-curbs?traffic_source=rss",
+        "https://www.aa.com.tr/en/world/gaza-storm-floods-damages-22-500-tents-kills-5-year-old-boy-officials/4146266",
+        "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss"
+      ],
+      "stat": "22,500",
+      "stat_label": "TENTS FLOODED",
+      "hero": false,
+      "rank": 7,
+      "url_verified": true,
+      "feeds": [
+        "aj",
+        "anadolu",
+        "bbc_me",
+        "f24b"
+      ]
+    },
+    {
+      "id": "india-delimitation",
+      "region": "SOUTH ASIA",
+      "country": "India",
+      "lat": 28.61,
+      "lon": 77.21,
+      "pin": "New Delhi",
+      "category": "POLITICS",
+      "headline": "Modi's parliament expansion cleared",
+      "short": "India redraws seat map",
+      "fact": "Lawmakers cleared the delimitation bill, one of India's most significant electoral reforms in decades, expanding parliament and redrawing seat boundaries. Critics call it gerrymandering that favours Modi's strongholds; the government denies it.",
+      "verify": "CONFIRMED",
+      "sources": [
+        "BBC",
+        "NPR"
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
+        "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains",
+        "https://timesofindia.indiatimes.com/india/from-parasite-jibe-to-ball-tampering-analogy-pm-modi-slams-congress-over-opposition-to-delimitation-bills/articleshow/136422391.cms"
+      ],
+      "stat": "543",
+      "stat_label": "SEATS TO REDRAW",
+      "hero": false,
+      "rank": 8,
+      "url_verified": true,
+      "feeds": [
+        "bbc_world",
+        "npr",
+        "toi"
+      ]
+    },
+    {
+      "id": "israel-coalition",
+      "region": "MIDDLE EAST",
+      "country": "Israel",
+      "lat": 31.77,
+      "lon": 35.21,
+      "pin": "Jerusalem",
+      "category": "POLITICS",
+      "headline": "Bennett ultimatum stalls coalition",
+      "short": "Netanyahu's rivals stall",
+      "fact": "Naftali Bennett said he will not join a government relying on an Arab party's support and set conditions for ultra-Orthodox parties, narrowing ex-general Gadi Eisenkot's path to ousting Benjamin Netanyahu after inconclusive October elections.",
+      "verify": "CONFIRMED",
+      "sources": [
+        "BBC",
+        "Al Jazeera",
+        "France 24"
+      ],
+      "urls": [
+        "https://www.aljazeera.com/news/2026/12/3/bennetts-demands-backfire-in-israel-leaving-netanyahus-future-in-doubt?traffic_source=rss",
+        "https://www.aljazeera.com/news/2026/12/3/bennetts-party-dumps-him-what-it-means-for-eisenkot-israel-govt-talks?traffic_source=rss",
+        "https://www.aa.com.tr/en/world/saudi-led-coalition-says-debris-from-intercepted-houthi-cruise-missile-fell-on-riyadh-office-tower/4146082"
+      ],
+      "stat": "October",
+      "stat_label": "ELECTION DEADLOCK",
+      "hero": false,
+      "rank": 9,
+      "url_verified": true,
+      "feeds": [
+        "aj",
+        "anadolu",
+        "bbc_me",
+        "f24",
+        "toi"
+      ]
+    },
+    {
+      "id": "hormuz-tanker",
+      "region": "MIDDLE EAST",
+      "country": "Iran",
+      "lat": 26.57,
+      "lon": 56.25,
+      "pin": "Strait of Hormuz",
+      "category": "ENERGY",
+      "headline": "Tanker explodes on Hormuz mine",
+      "short": "Tanker hits Hormuz mine",
+      "fact": "Iran's army said a tanker struck a naval mine and exploded in the Strait of Hormuz, and that it shot down a reconnaissance drone west of the strait. Iraq's oil exports through Hormuz have been near-halted for nine months, at a cost Baghdad puts near $60bn.",
+      "verify": "CLAIM",
+      "sources": [
+        "Anadolu",
+        "Iranian army",
+        "France 24",
+        "UN Security Council"
+      ],
+      "urls": [
+        "https://www.aa.com.tr/en/world/tanker-explodes-after-striking-naval-mine-in-strait-of-hormuz-says-iran/4146421",
+        "https://www.france24.com/en/tv-shows/focus/20261203-iraq-s-trade-with-iran-increasingly-under-threat"
+      ],
+      "stat": "$60bn",
+      "stat_label": "IRAQ EXPORT LOSS",
+      "hero": false,
+      "rank": 10,
+      "url_verified": true,
+      "feeds": [
+        "anadolu",
+        "f24"
+      ]
+    },
+    {
+      "id": "us-oil-reserve",
+      "region": "NORTH AMERICA",
+      "country": "United States",
+      "lat": 29.95,
+      "lon": -90.07,
+      "pin": "US Gulf Coast",
+      "category": "ENERGY",
+      "headline": "US oil reserve lowest in 40 years",
+      "short": "US reserve at 40-year low",
+      "fact": "US strategic oil reserves fell to 270.5 million barrels, the lowest level in more than four decades.",
+      "verify": "REPORTED",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "urls": [
+        "https://www.aljazeera.com/economy/2026/12/3/us-oil-reserve-hits-lowest-level-in-more-than-four-decades?traffic_source=rss"
+      ],
+      "stat": "270.5",
+      "stat_label": "MILLION BARRELS",
+      "hero": false,
+      "rank": 11,
+      "url_verified": true,
+      "feeds": [
+        "aj"
+      ]
+    },
+    {
+      "id": "encryption-warning",
+      "region": "GLOBAL",
+      "country": "World",
+      "lat": 38.9,
+      "lon": -77.04,
+      "pin": "NSA / Washington",
+      "category": "CYBER",
+      "headline": "NSA: AI is breaking encryption",
+      "short": "AI cracks at encryption",
+      "fact": "The NSA, CISA and the Office of the National Cyber Director warned that recent AI advances affect cryptography in use but pose no immediate widespread threat. Eight tech firms - Amazon, Anthropic, Apple, Google, Microsoft and OpenAI among them - urged faster adoption of post-quantum standards.",
+      "verify": "CONFIRMED",
+      "sources": [
+        "BBC",
+        "Anadolu",
+        "Japan Times",
+        "Times of India"
+      ],
+      "urls": [
+        "https://www.aa.com.tr/en/world/nsa-calls-for-quicker-encryption-upgrades-as-ai-breakthrough-raises-security-concerns/4146022",
+        "https://www.japantimes.co.jp/business/2026/12/03/tech/tech-companies-advanced-encryption-warning/",
+        "https://timesofindia.indiatimes.com/world/us/us-warns-of-a-global-ai-encryption-crisis-one-that-could-threaten-indias-digital-security/articleshow/136426573.cms"
+      ],
+      "stat": "8",
+      "stat_label": "TECH FIRMS WARNING",
+      "hero": false,
+      "rank": 12,
+      "url_verified": true,
+      "feeds": [
+        "anadolu",
+        "jt",
+        "toi"
+      ]
+    },
+    {
+      "id": "nobel-chair",
+      "region": "EUROPE",
+      "country": "Norway",
+      "lat": 59.91,
+      "lon": 10.75,
+      "pin": "Oslo",
+      "category": "POLITICS",
+      "headline": "Norway ousts Nobel committee chair",
+      "short": "Nobel panel shake-up",
+      "fact": "Norway's Labour Party dropped Jorgen Watne Frydnes as its Nobel Committee nominee and named theologian Sturla Stalsett after an internal revolt, a rare move that defenders say could call the committee's independence into question.",
+      "verify": "CONFIRMED",
+      "sources": [
+        "BBC",
+        "Anadolu",
+        "Al Jazeera"
+      ],
+      "urls": [
+        "https://www.aljazeera.com/news-analysis/2026/12/3/amid-trump-attacks-norway-nobel-panel-shakeup-puts-israel-critic-in-charge?traffic_source=rss",
+        "https://www.aa.com.tr/en/europe/norway-s-labour-party-drops-nobel-committee-chair-as-its-nominee/4146281",
+        "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss"
+      ],
+      "stat": "rare",
+      "stat_label": "PANEL INTERVENTION",
+      "hero": false,
+      "rank": 13,
+      "url_verified": true,
+      "feeds": [
+        "aj",
+        "anadolu",
+        "bbc_europe",
+        "jt"
+      ]
+    },
+    {
+      "id": "eu-deepfake-ban",
+      "region": "EUROPE",
+      "country": "European Union",
+      "lat": 50.85,
+      "lon": 4.35,
+      "pin": "Brussels",
+      "category": "TECHNOLOGY",
+      "headline": "EU bans sexual deepfakes",
+      "short": "EU deepfake ban in force",
+      "fact": "An EU ban on AI tools that let users make sexual deepfakes without consent came into force, with regulators pressing Apple, Google and Meta to explain how they keep such apps off their stores, months after Elon Musk's Grok sparked a backlash over explicit fake images.",
+      "verify": "CONFIRMED",
+      "sources": [
+        "France 24",
+        "EU Commission"
+      ],
+      "urls": [
+        "https://www.france24.com/en/europe/20261203-eu-ban-on-sexual-deepfakes-comes-into-effect-after-grok-scandal-over-ai-nudes"
+      ],
+      "stat": "EU-wide",
+      "stat_label": "BAN IN FORCE",
+      "hero": false,
+      "rank": 14,
+      "url_verified": true,
+      "feeds": [
+        "f24"
+      ]
+    },
+    {
+      "id": "syria-general",
+      "region": "EUROPE",
+      "country": "France / Syria",
+      "lat": 48.85,
+      "lon": 2.35,
+      "pin": "Paris",
+      "category": "JUSTICE",
+      "headline": "Syrian ex-general held in France",
+      "short": "Assad adviser arrested",
+      "fact": "Syrian former general Bassam al-Hassan, once a top adviser to ousted ruler Bashar al-Assad, was taken into custody in France after extradition from Lebanon, accused of complicity in crimes against humanity over chemical attacks.",
+      "verify": "CONFIRMED",
+      "sources": [
+        "France 24",
+        "French anti-terror prosecutors"
+      ],
+      "urls": [
+        "https://www.france24.com/en/video/20261203-syrian-ex-general-accused-over-chemical-weapons-use-held-in-france"
+      ],
+      "stat": "15 yrs",
+      "stat_label": "SIMILAR CASE SOUGHT",
+      "hero": false,
+      "rank": 15,
+      "url_verified": true,
+      "feeds": [
+        "f24"
+      ]
+    },
+    {
+      "id": "saudi-syria-drill",
+      "region": "MIDDLE EAST",
+      "country": "Saudi Arabia",
+      "lat": 24.71,
+      "lon": 46.68,
+      "pin": "Riyadh",
+      "category": "SECURITY",
+      "headline": "Syrian officers killed in Saudi drill",
+      "short": "Drill deaths in Saudi Arabia",
+      "fact": "Several Syrian military officers were killed and others wounded in what Saudi and Syrian officials called an accidental error during a joint naval exercise at a military camp, days after a Syria-Saudi military cooperation agreement.",
+      "verify": "CONFIRMED",
+      "sources": [
+        "Anadolu",
+        "Al Jazeera",
+        "Saudi Defence Ministry"
+      ],
+      "urls": [
+        "https://www.aljazeera.com/news/2026/12/3/several-syrian-soldiers-killed-in-military-exercise-in-saudi-arabia?traffic_source=rss",
+        "https://www.aa.com.tr/en/world/several-syrian-military-officers-killed-others-injured-in-accidental-error-during-training-in-saudi-arabia/4146616"
+      ],
+      "stat": "joint",
+      "stat_label": "NAVAL EXERCISE",
+      "hero": false,
+      "rank": 16,
+      "url_verified": true,
+      "feeds": [
+        "aj",
+        "anadolu"
+      ]
+    },
+    {
+      "id": "sudan-guesthouse",
+      "region": "AFRICA",
+      "country": "Sudan",
+      "lat": 12.05,
+      "lon": 24.88,
+      "pin": "Nyala, Darfur",
+      "category": "HUMANITARIAN",
+      "headline": "UN condemns Darfur drone strike",
+      "short": "Aid workers hit in Nyala",
+      "fact": "The top UN official in Sudan urged warring parties to protect aid workers after a drone hit a humanitarian guesthouse in Nyala. Separately, Khartoum welcomed the UAE's exit from the Quad, calling for an end to 'interference'.",
+      "verify": "CONFIRMED",
+      "sources": [
+        "United Nations",
+        "Al Jazeera"
+      ],
+      "urls": [
+        "https://www.aljazeera.com/news/2026/12/3/sudan-welcomes-uaes-quad-exit-calls-for-end-to-interference-in-affairs?traffic_source=rss",
+        "https://news.un.org/feed/view/en/story/2026/12/1168923"
+      ],
+      "stat": "Nyala",
+      "stat_label": "GUESTHOUSE HIT",
+      "hero": false,
+      "rank": 17,
+      "url_verified": true,
+      "feeds": [
+        "aj",
+        "un"
+      ]
+    },
+    {
+      "id": "nepal-unesco-taekwondo",
+      "region": "EAST ASIA",
+      "country": "North Korea",
+      "lat": 39.03,
+      "lon": 125.75,
+      "pin": "Pyongyang",
+      "category": "CULTURE",
+      "headline": "North Korea's taekwondo joins UNESCO",
+      "short": "Taekwondo listed by UNESCO",
+      "fact": "North Korea's taekwondo was added to UNESCO's Intangible Cultural Heritage list. Algeria separately won inscription of the zellige tile craft, a symbolic victory in Rabat's and Algiers' heritage contest.",
+      "verify": "REPORTED",
+      "sources": [
+        "Al Jazeera",
+        "UNESCO",
+        "Le Monde"
+      ],
+      "urls": [
+        "https://www.aljazeera.com/sports/2026/12/3/north-koreas-taekwondo-added-to-unescos-intangible-cultural-heritage-list?traffic_source=rss",
+        "https://www.lemonde.fr/afrique/article/2026/12/03/l-algerie-obtient-l-inscription-du-zellige-au-patrimoine-de-l-unesco-une-victoire-symbolique-face-au-maroc_6817902_3212.html"
+      ],
+      "stat": "DPRK",
+      "stat_label": "HERITAGE LISTING",
+      "hero": false,
+      "rank": 18,
+      "url_verified": true,
+      "feeds": [
+        "aj",
+        "lm"
+      ]
+    },
+    {
+      "id": "ghana-cyber",
+      "region": "AFRICA",
+      "country": "Ghana",
+      "lat": 5.56,
+      "lon": -0.2,
+      "pin": "Accra",
+      "category": "CYBER",
+      "headline": "Ghana bank outage was a cyberattack",
+      "short": "Ghana finance paralysed",
+      "fact": "For a week banking apps and mobile-money services have been disrupted across Ghana; the central bank acknowledged a cyberattack and attributed it to 'swarms of AI agents'.",
+      "verify": "REPORTED",
+      "sources": [
+        "Le Monde",
+        "Bank of Ghana"
+      ],
+      "urls": [
+        "https://www.dw.com/en/african-leaders-push-to-end-reliance-on-outside-money/a-80132106?maca=en-rss-en-africa-8291-rdf",
+        "https://www.lemonde.fr/afrique/article/2026/12/03/au-ghana-une-cyberattaque-paralyse-le-systeme-financier-du-pays_6817884_3212.html"
+      ],
+      "stat": "1 week",
+      "stat_label": "SERVICES DOWN",
+      "hero": false,
+      "rank": 19,
+      "url_verified": true,
+      "feeds": [
+        "dw_africa",
+        "lm"
+      ]
+    },
+    {
+      "id": "uk-ransomware",
+      "region": "EUROPE",
+      "country": "United Kingdom",
+      "lat": 51.51,
+      "lon": -0.13,
+      "pin": "London",
+      "category": "CYBER",
+      "headline": "UK to ban ransomware payments",
+      "short": "UK bans ransom payments",
+      "fact": "Britain will ban schools and hospitals from paying ransomware demands, after the Department for Work and Pensions was hit by a cyberattack last week.",
+      "verify": "REPORTED",
+      "sources": [
+        "Japan Times",
+        "UK government",
+        "Le Monde"
+      ],
+      "urls": [
+        "https://www.japantimes.co.jp/news/2026/12/03/world/uk-ban-schools-hospitals-ransomware/"
+      ],
+      "stat": "ban",
+      "stat_label": "PUBLIC SECTOR",
+      "hero": false,
+      "rank": 20,
+      "url_verified": true,
+      "feeds": [
+        "jt"
+      ]
+    },
+    {
+      "id": "lepen-eu",
+      "region": "EUROPE",
+      "country": "France",
+      "lat": 48.85,
+      "lon": 2.35,
+      "pin": "Paris",
+      "category": "POLITICS",
+      "headline": "Le Pen threatens EU 'blocking minority'",
+      "short": "Le Pen eyes EU bloc",
+      "fact": "Marine Le Pen, the far-right favourite in France's presidential race, said Paris could team up with right-leaning governments in Italy, Spain and Poland to block EU decisions if she is elected next year.",
+      "verify": "REPORTED",
+      "sources": [
+        "France 24",
+        "Le Monde"
+      ],
+      "urls": [
+        "https://www.france24.com/en/france/20261203-le-pen-says-france-could-block-eu-decisions-with-right-wing-allies",
+        "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/03/presidentielle-2027-marine-le-pen-affirme-qu-elle-denoncera-la-reconnaissance-d-un-etat-de-palestine-si-elle-est-elue_6817865_6205049.html"
+      ],
+      "stat": "2027",
+      "stat_label": "FRENCH ELECTION",
+      "hero": false,
+      "rank": 21,
+      "url_verified": true,
+      "feeds": [
+        "f24",
+        "lm"
+      ]
+    },
+    {
+      "id": "bolivia-ruling",
+      "region": "SOUTH AMERICA",
+      "country": "Bolivia",
+      "lat": -16.5,
+      "lon": -68.15,
+      "pin": "La Paz",
+      "category": "JUSTICE",
+      "headline": "Bolivia ex-army chief gets 15 years",
+      "short": "Coup attempt verdict",
+      "fact": "General Juan Jose Zuniga was found guilty of leading the June 2024 armed uprising against the government and sentenced to 15 years in prison.",
+      "verify": "REPORTED",
+      "sources": [
+        "BBC"
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cmzxv1dq970ro?at_medium=RSS&at_campaign=rss"
+      ],
+      "stat": "15 yrs",
+      "stat_label": "SENTENCE",
+      "hero": false,
+      "rank": 22,
+      "url_verified": true,
+      "feeds": [
+        "bbc_latam"
+      ]
+    },
+    {
+      "id": "argentina-plant",
+      "region": "SOUTH AMERICA",
+      "country": "Argentina",
+      "lat": -45.86,
+      "lon": -67.48,
+      "pin": "Comodoro Rivadavia",
+      "category": "ENERGY",
+      "headline": "Blasts at Argentina petrochemical plant",
+      "short": "Petrochemical plant fire",
+      "fact": "Flames and smoke billowed from the Pecom petrochemical plant in Comodoro Rivadavia, in Argentina's southern Chubut province, with repeated explosions reported.",
+      "verify": "REPORTED",
+      "sources": [
+        "France 24"
+      ],
+      "urls": [
+        "https://www.france24.com/en/video/20261203-argentina-massive-fire-and-explosions-at-petrochemical-plant"
+      ],
+      "stat": "Chubut",
+      "stat_label": "PLANT ABLAZE",
+      "hero": false,
+      "rank": 23,
+      "url_verified": true,
+      "feeds": [
+        "f24"
+      ]
+    },
+    {
+      "id": "botswana-elephants",
+      "region": "AFRICA",
+      "country": "Botswana",
+      "lat": -24.65,
+      "lon": 25.91,
+      "pin": "Gaborone",
+      "category": "ENVIRONMENT",
+      "headline": "40+ elephants die after pump fails",
+      "short": "Elephants die at waterhole",
+      "fact": "Botswana, home to the world's largest elephant population of more than 130,000 animals, is investigating the deaths of over 40 elephants after a water pump failure.",
+      "verify": "REPORTED",
+      "sources": [
+        "BBC",
+        "Botswana wildlife authorities"
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss"
+      ],
+      "stat": "130,000",
+      "stat_label": "ELEPHANTS IN BOTSWANA",
+      "hero": false,
+      "rank": 24,
+      "url_verified": true,
+      "feeds": [
+        "bbc_africa"
+      ]
+    },
+    {
+      "id": "maldives-manta",
+      "region": "SOUTH ASIA",
+      "country": "Maldives",
+      "lat": 5.33,
+      "lon": 72.9,
+      "pin": "Maamunagau Lagoon",
+      "category": "SCIENCE",
+      "headline": "First manta ray nursery confirmed",
+      "short": "Manta nursery found",
+      "fact": "A new study confirmed the first known manta ray nursery in the Maldives, at Maamunagau Lagoon; researchers hope it will lead to stronger protection.",
+      "verify": "REPORTED",
+      "sources": [
+        "Anadolu",
+        "peer-reviewed study"
+      ],
+      "urls": [
+        "https://www.aa.com.tr/en/world/new-study-confirms-first-manta-ray-nursery-in-the-maldives/4146965"
+      ],
+      "stat": "1st",
+      "stat_label": "MANTA NURSERY",
+      "hero": false,
+      "rank": 25,
+      "url_verified": true,
+      "feeds": [
+        "anadolu"
+      ]
+    },
+    {
+      "id": "icc-japan",
+      "region": "EAST ASIA",
+      "country": "Japan",
+      "lat": 35.68,
+      "lon": 139.69,
+      "pin": "Tokyo",
+      "category": "JUSTICE",
+      "headline": "Japan proposes ICC prosecutor reform",
+      "short": "Japan moves on ICC",
+      "fact": "Japan, the ICC's largest contributor at about 15% of its budget, proposed reforming the court's Prosecutors' Office and said the proposal was not made at the request of the United States.",
+      "verify": "REPORTED",
+      "sources": [
+        "Japan Times",
+        "ICC Assembly of States Parties"
+      ],
+      "urls": [
+        "https://www.japantimes.co.jp/news/2026/12/03/japan/crime-legal/japan-state-minister-nakasone-speech-icc/",
+        "https://www.japantimes.co.jp/news/2026/12/03/asia-pacific/crime-legal/nobel-ressa-duterte-killings-icc/",
+        "https://news.web.nhk/newsweb/na/nd-20261203de85396"
+      ],
+      "stat": "15%",
+      "stat_label": "OF ICC BUDGET",
+      "hero": false,
+      "rank": 26,
+      "url_verified": true,
+      "feeds": [
+        "jt",
+        "nhk"
+      ]
+    },
+    {
+      "id": "ressure-duterte",
+      "region": "SOUTHEAST ASIA",
+      "country": "Philippines",
+      "lat": 14.6,
+      "lon": 120.98,
+      "pin": "Manila / The Hague",
+      "category": "JUSTICE",
+      "headline": "Ressa recounts Duterte killings at ICC",
+      "short": "Ressa testifies on drug war",
+      "fact": "Nobel laureate Maria Ressa, tearful, testified at the ICC that the killings of Duterte's 'war on drugs' began only hours after he became president.",
+      "verify": "REPORTED",
+      "sources": [
+        "Japan Times",
+        "Rappler"
+      ],
+      "urls": [
+        "https://www.japantimes.co.jp/news/2026/12/03/asia-pacific/crime-legal/nobel-ressa-duterte-killings-icc/"
+      ],
+      "stat": "ICC",
+      "stat_label": "TESTIMONY",
+      "hero": false,
+      "rank": 27,
+      "url_verified": true,
+      "feeds": [
+        "jt"
+      ]
+    },
+    {
+      "id": "billionaires-ubs",
+      "region": "GLOBAL",
+      "country": "World",
+      "lat": 47.37,
+      "lon": 8.55,
+      "pin": "Zurich",
+      "category": "ECONOMY",
+      "headline": "Billionaire wealth hits record $19.7T",
+      "short": "Billionaires at $19.7T",
+      "fact": "The number of billionaires worldwide passed 3,000 for the first time and their combined wealth hit a record $19.7 trillion, the strongest annual growth in five years, per a UBS report.",
+      "verify": "REPORTED",
+      "sources": [
+        "Anadolu",
+        "UBS report"
+      ],
+      "urls": [
+        "https://www.aa.com.tr/en/world/world-s-billionaires-grow-richer-as-combined-wealth-hits-record-197t-ubs-report/4146919",
+        "https://www.dw.com/en/how-much-influence-does-china-have-over-southeast-asia-s-billionaires/a-80118019?maca=en-rss-en-world-4025-rdf"
+      ],
+      "stat": "$19.7T",
+      "stat_label": "RECORD WEALTH",
+      "hero": false,
+      "rank": 28,
+      "url_verified": true,
+      "feeds": [
+        "anadolu",
+        "dw"
+      ]
+    },
+    {
+      "id": "epstein-bill",
+      "region": "NORTH AMERICA",
+      "country": "United States",
+      "lat": 38.9,
+      "lon": -77.04,
+      "pin": "US Senate",
+      "category": "POLITICS",
+      "headline": "Epstein disclosure bill passes Senate",
+      "short": "Epstein files bill passes",
+      "fact": "A bill letting Epstein's victims, state attorneys general and members of Congress sue the Justice Department to force release of files passed the Senate and went to the president.",
+      "verify": "REPORTED",
+      "sources": [
+        "Japan Times",
+        "BBC"
+      ],
+      "urls": [
+        "https://www.japantimes.co.jp/news/2026/12/03/world/politics/epstein-disclosure-bill-senate-trump/"
+      ],
+      "stat": "Senate",
+      "stat_label": "BILL PASSED",
+      "hero": false,
+      "rank": 29,
+      "url_verified": true,
+      "feeds": [
+        "jt"
+      ]
+    },
+    {
+      "id": "nvidia-iran-satellite",
+      "region": "MIDDLE EAST",
+      "country": "Iran / China",
+      "lat": 32.65,
+      "lon": 51.67,
+      "pin": "Isfahan",
+      "category": "TECHNOLOGY",
+      "headline": "Nvidia chips trained China's Iran-linked model",
+      "short": "Chips trained Iran-linked AI",
+      "fact": "Chinese researchers used 16 Nvidia A800 chips to train a model analysing images from the Jilin-1 satellite network; one satellite from it was reportedly used by Iran to monitor US bases in Saudi Arabia and Jordan.",
+      "verify": "CLAIM",
+      "sources": [
+        "Anadolu",
+        "CNBC report"
+      ],
+      "urls": [
+        "https://www.aa.com.tr/en/economy/-nvidia-chips-trained-ai-for-chinese-satellite-network-linked-to-iranian-strikes-on-us-bases-report/4146668"
+      ],
+      "stat": "16",
+      "stat_label": "A800 CHIPS USED",
+      "hero": false,
+      "rank": 30,
+      "url_verified": true,
+      "feeds": [
+        "anadolu"
+      ]
+    },
+    {
+      "id": "texas-crash",
+      "region": "NORTH AMERICA",
+      "country": "United States",
+      "lat": 32.78,
+      "lon": -96.8,
+      "pin": "Dallas",
+      "category": "ACCIDENT",
+      "headline": "Plane hits Texas home; two dead",
+      "short": "Training flight crash",
+      "fact": "A light aircraft on a training flight crashed into a house near Dallas, bursting into flames and killing the pilot and a passenger.",
+      "verify": "REPORTED",
+      "sources": [
+        "Times of India",
+        "FAA"
+      ],
+      "urls": [
+        "https://timesofindia.indiatimes.com/world/us/us-plane-crashes-into-texas-home-near-dallas-bursts-into-flames-pilot-passenger-killed/articleshow/136423668.cms"
+      ],
+      "stat": "2",
+      "stat_label": "KILLED ON GROUND",
+      "hero": false,
+      "rank": 31,
+      "url_verified": true,
+      "feeds": [
+        "toi"
+      ]
+    },
+    {
+      "id": "andrew-london",
+      "region": "EUROPE",
+      "country": "United Kingdom",
+      "lat": 51.51,
+      "lon": -0.13,
+      "pin": "City of London",
+      "category": "JUSTICE",
+      "headline": "Andrew stripped of City of London honour",
+      "short": "Andrew loses city honour",
+      "fact": "Andrew Mountbatten-Windsor was stripped of the Freedom of the City of London over his association with Jeffrey Epstein.",
+      "verify": "REPORTED",
+      "sources": [
+        "BBC",
+        "City of London Corporation"
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cmx20wpg5xezo?at_medium=RSS&at_campaign=rss"
+      ],
+      "stat": "City",
+      "stat_label": "HONOUR REVOKED",
+      "hero": false,
+      "rank": 32,
+      "url_verified": true,
+      "feeds": [
+        "bbc_top"
+      ]
+    },
+    {
+      "id": "malawi-fuel",
+      "region": "AFRICA",
+      "country": "Malawi",
+      "lat": -13.96,
+      "lon": 33.79,
+      "pin": "Lilongwe",
+      "category": "ECONOMY",
+      "headline": "Malawi fuel queues stretch for days",
+      "short": "Malawi runs short of fuel",
+      "fact": "Motorists in Malawi spent days in queues as fuel shortages drove prices up, a recurrence of a decade-long crisis linked to insufficient foreign currency.",
+      "verify": "REPORTED",
+      "sources": [
+        "BBC"
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cqdr1nnjmde7o?at_medium=RSS&at_campaign=rss"
+      ],
+      "stat": "10 yrs",
+      "stat_label": "RECURRING CRISIS",
+      "hero": false,
+      "rank": 33,
+      "url_verified": true,
+      "feeds": [
+        "bbc_africa"
+      ]
+    },
+    {
+      "id": "chameleone",
+      "region": "AFRICA",
+      "country": "Uganda",
+      "lat": 0.35,
+      "lon": 32.58,
+      "pin": "Kampala",
+      "category": "CULTURE",
+      "headline": "Ugandan music legend dies at 47",
+      "short": "Jose Chameleone dies",
+      "fact": "Ugandan singer Jose Chameleone died aged 47 of chronic pancreatitis, a post-mortem revealed.",
+      "verify": "REPORTED",
+      "sources": [
+        "BBC"
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo?at_medium=RSS&at_campaign=rss"
+      ],
+      "stat": "47",
+      "stat_label": "AGE AT DEATH",
+      "hero": false,
+      "rank": 34,
+      "url_verified": true,
+      "feeds": [
+        "bbc_africa"
+      ]
+    },
+    {
+      "id": "china-microdrama",
+      "region": "EAST ASIA",
+      "country": "China",
+      "lat": 31.23,
+      "lon": 121.47,
+      "pin": "Shanghai",
+      "category": "CULTURE",
+      "headline": "China pulls 500,000 microdramas",
+      "short": "Beijing purges microdramas",
+      "fact": "Chinese authorities said they had already removed half a million microdramas deemed crass or formulaic, cracking down on 'bossy CEOs' and time-travel tropes as the industry booms.",
+      "verify": "REPORTED",
+      "sources": [
+        "BBC"
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o?at_medium=RSS&at_campaign=rss"
+      ],
+      "stat": "500,000",
+      "stat_label": "SHOWS REMOVED",
+      "hero": false,
+      "rank": 35,
+      "url_verified": true,
+      "feeds": [
+        "bbc_asia"
+      ]
+    },
+    {
+      "id": "lebanon-hezbollah",
+      "region": "MIDDLE EAST",
+      "country": "Lebanon",
+      "lat": 33.89,
+      "lon": 35.5,
+      "pin": "Beirut",
+      "category": "POLITICS",
+      "headline": "Hezbollah fury at Beirut arms referral",
+      "short": "Beirut refers Hezbollah",
+      "fact": "Lebanon's government decided to send members of the armed movement before the Council of Justice, an exceptional tribunal, over arms transport - an unprecedented decision that drew the anger of Hezbollah's supporters.",
+      "verify": "REPORTED",
+      "sources": [
+        "Le Monde",
+        "Al Jazeera"
+      ],
+      "urls": [
+        "https://www.lemonde.fr/international/video/2026/12/03/le-liban-en-images-la-colere-des-soutiens-du-hezbollah-apres-une-decision-du-gouvernement_6817869_3210.html"
+      ],
+      "stat": "1st",
+      "stat_label": "ARMS REFERRAL",
+      "hero": false,
+      "rank": 36,
+      "url_verified": true,
+      "feeds": [
+        "lm"
+      ]
+    },
+    {
+      "id": "africa-capital",
+      "region": "AFRICA",
+      "country": "Ghana / Africa",
+      "lat": 6.69,
+      "lon": -1.62,
+      "pin": "Kumasi",
+      "category": "ECONOMY",
+      "headline": "African leaders push to end aid reliance",
+      "short": "Africa seeks own capital",
+      "fact": "Ghanaian President John Mahama signed memoranda of understanding to move toward a financially healthier Africa less reliant on foreign capital, as leaders met to push for domestic financing.",
+      "verify": "REPORTED",
+      "sources": [
+        "DW",
+        "Ghana presidency"
+      ],
+      "urls": [
+        "https://www.dw.com/en/african-leaders-push-to-end-reliance-on-outside-money/a-80132106?maca=en-rss-en-africa-8291-rdf"
+      ],
+      "stat": "MoUs",
+      "stat_label": "SIGNED IN ACCRA",
+      "hero": false,
+      "rank": 37,
+      "url_verified": true,
+      "feeds": [
+        "dw_africa"
+      ]
+    },
+    {
+      "id": "gaza-disability",
+      "region": "MIDDLE EAST",
+      "country": "Palestine",
+      "lat": 31.5,
+      "lon": 34.47,
+      "pin": "Gaza City",
+      "category": "HEALTH",
+      "headline": "50,000 Gazans left with disabilities",
+      "short": "50,000 permanently disabled",
+      "fact": "50,000 Palestinians in Gaza now suffer permanent disabilities, most of them children, as rehabilitation services decline by 62% under restrictions on medical supplies.",
+      "verify": "REPORTED",
+      "sources": [
+        "Anadolu",
+        "Gaza health authorities"
+      ],
+      "urls": [
+        "https://www.aa.com.tr/en/middle-east/50-000-palestinians-suffer-permanent-disabilities-in-gaza-amid-israeli-blockade/4146453"
+      ],
+      "stat": "62%",
+      "stat_label": "REHAB SERVICES LOST",
+      "hero": false,
+      "rank": 38,
+      "url_verified": true,
+      "feeds": [
+        "anadolu"
+      ]
+    },
+    {
+      "id": "november-heat",
+      "region": "GLOBAL",
+      "country": "World",
+      "lat": -20.0,
+      "lon": -40.0,
+      "pin": "Global",
+      "category": "CLIMATE",
+      "headline": "November heat 'not due until the 2030s'",
+      "short": "November breaks 2C above pre-industrial",
+      "fact": "The world averaged more than 2.05C above pre-industrial temperatures last month, the European climate service Copernicus reported - past the Paris Agreement's 1.5C goal and at a level of warmth many climate models did not expect for another seven or eight years.",
+      "verify": "CONFIRMED",
+      "sources": [
+        "NPR",
+        "Copernicus",
+        "BBC",
+        "Al Jazeera",
+        "United Nations"
+      ],
+      "urls": [
+        "https://www.france24.com/en/france/20261203-france-records-2026-as-hottest-year-ever-with-temperatures-averaging-15%C2%B0c",
+        "https://www.japantimes.co.jp/culture/2026/12/03/film/my-crazy-feminist-girlfriend/",
+        "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat"
+      ],
+      "stat": "2.05C",
+      "stat_label": "ABOVE PRE-INDUSTRIAL",
+      "hero": true,
+      "rank": 0,
+      "feeds": [
+        "f24",
+        "jt",
+        "npr"
+      ],
+      "url_verified": true
+    },
+    {
+      "id": "france-hottest",
+      "region": "EUROPE",
+      "country": "France",
+      "lat": 46.6,
+      "lon": 2.4,
+      "pin": "Paris",
+      "category": "CLIMATE",
+      "headline": "France's hottest year on record",
+      "short": "France 2026 hottest year ever",
+      "fact": "France endured its hottest year on record in 2026, officials said on Thursday: temperatures averaged 15C, some 3.3C above pre-industrial times.",
+      "verify": "REPORTED",
+      "sources": [
+        "France 24",
+        "Metéo-France"
+      ],
+      "urls": [
+        "https://www.france24.com/en/france/20261203-france-records-2026-as-hottest-year-ever-with-temperatures-averaging-15%C2%B0c"
+      ],
+      "stat": "+3.3C",
+      "stat_label": "FRANCE VS PRE-INDUSTRIAL",
+      "hero": true,
+      "rank": 39,
+      "feeds": [
+        "f24"
+      ],
+      "url_verified": true
+    }
+  ]
+}
